@@ -4,15 +4,15 @@ from pathlib import Path
 
 ENTRY = """Mahogany and teak candle for a first pour
 
-Original blend inspired by public notes, no proprietary formula claimed. Rich mahogany, black teakwood, and dark oak sit under a breath of frosted lavender.
+An original blend drawn from the public notes of a mahogany teakwood candle: rich mahogany, black teakwood, dark oak, and frosted lavender on top. This is my own blend, not the proprietary formula.
 
-You need 454 g soy wax, 41 g fragrance oil at a 9 percent load, one medium cotton wick of about 1 g for a 75 mm heat proof jar, a thermometer, and a gram scale. This is a small batch, so weigh everything twice.
+For one 600 ml heat proof jar about 75 mm wide, weigh 454 g soy wax, 41 g fragrance oil at a 9 percent load, and one medium cotton wick of about 1 g. Have a thermometer and a scale ready.
 
-Melt the wax in a clean jug in a water bath. Keep the heat low and stir now and then until it reads 80 C and looks clear.
+Melt the wax in a clean jug in a water bath on low heat, stirring now and then until it reads 80 C and looks clear.
 
-Off the heat, let it drop to 65 C, add the fragrance, and stir gently for a minute.
+Off the heat, let it fall to 65 C, add the 41 g of fragrance, and stir gently for two minutes.
 
-Stand the wick centered in the jar. Pour slowly at 60 C and stop 15 mm below the rim.
+Stand the wick centered, pour at 60 C, and stop 15 mm below the rim. Tap the jug once to knock out bubbles.
 
 Cool undisturbed for 24 hours, trim the wick to 5 mm, then cure 7 days before the first burn.
 
